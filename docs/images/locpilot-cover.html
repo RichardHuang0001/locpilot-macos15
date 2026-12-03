@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>LocPilot 产品主图</title>
+<style>
+/* Visual direction: Linear's restrained dark canvas and product-first framing. */
+:root { --canvas:#090d12; --surface:#141b21; --line:#2b383d; --ink:#f5f7f6; --muted:#a2afb1; --accent:#83d8b7; }
+* { box-sizing:border-box; }
+html,body { margin:0; width:1600px; height:900px; overflow:hidden; }
+body { background:var(--canvas); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; }
+.cover { width:1600px; height:900px; position:relative; overflow:hidden; background:radial-gradient(ellipse at 72% 47%,#1c3032 0%,#10191e 37%,var(--canvas) 75%); }
+.cover:before { content:""; position:absolute; inset:0; background-image:linear-gradient(#ffffff07 1px, transparent 1px),linear-gradient(90deg,#ffffff07 1px, transparent 1px); background-size:80px 80px; mask-image:linear-gradient(90deg,transparent,#0008); }
+.brand { position:absolute; top:73px; left:82px; display:flex; align-items:center; gap:16px; font-size:27px; font-weight:650; letter-spacing:-.5px; }
+.mark { width:41px; height:41px; border-radius:13px; background:var(--accent); display:grid; place-items:center; }
+.mark svg { width:24px; height:24px; }
+.copy { position:absolute; top:230px; left:82px; width:495px; }
+.eyebrow { color:var(--accent); font-size:15px; letter-spacing:2px; font-weight:650; }
+h1 { font-size:59px; line-height:1.2; letter-spacing:-2px; margin:27px 0 24px; font-weight:650; }
+p { margin:0; color:var(--muted); font-size:21px; line-height:1.75; }
+.features { display:flex; gap:12px; flex-wrap:wrap; margin-top:48px; }
+.features span { font-size:15px; color:#d3dfdb; border:1px solid #354744; background:#182320; padding:11px 15px; border-radius:8px; }
+.product { position:absolute; left:603px; top:171px; width:943px; padding:11px; background:var(--surface); border:1px solid #465652; border-radius:17px; box-shadow:0 36px 90px #0009; }
+.product img { display:block; width:100%; height:auto; border-radius:9px; }
+.product-label { position:absolute; right:57px; top:795px; color:#859894; font-size:14px; letter-spacing:.2px; }
+.footer { position:absolute; left:82px; bottom:72px; color:#879a97; font-size:15px; letter-spacing:.4px; }
+</style>
+</head>
+<body><main class="cover">
+<div class="brand"><div class="mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.7 7-12a7 7 0 1 0-14 0c0 6.3 7 12 7 12Z" fill="#143c32"/><circle cx="12" cy="9" r="2.5" fill="#83d8b7"/></svg></div>LocPilot</div>
+<div class="copy"><div class="eyebrow">LOCATION, SIMPLIFIED.</div><h1>点一下地图，<br>改变 iPhone 定位。</h1><p>连接设备，选好地点。<br>你想去的位置，一点即达。</p><div class="features"><span>地图选点</span><span>地点搜索</span><span>一键恢复</span></div></div>
+<div class="product"><img src="locpilot-app.jpg" alt="LocPilot 实际界面截图"></div>
+<div class="product-label">实际应用界面 · 模拟设备演示</div><div class="footer">为 macOS 而设计　 /　Apple Silicon</div>
+</main></body></html>
